@@ -1,0 +1,2 @@
+# cli-rust
+rust project
